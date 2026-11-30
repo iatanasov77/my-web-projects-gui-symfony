@@ -54,7 +54,7 @@ $(function()
     
     $( '#btnApplyDatasourceExporter' ).on( 'click', function ( e )
     {
-        alert( 'FormDatasourceExporter Submit !!!' );
+        // alert( 'FormDatasourceExporter Submit !!!' );
         $( '#FormDatasourceExporter' ).submit();
     });
 });
