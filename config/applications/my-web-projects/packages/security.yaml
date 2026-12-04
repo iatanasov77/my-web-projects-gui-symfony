@@ -36,4 +36,10 @@ security:
       - { path: ^/resetting/send-email, roles: PUBLIC_ACCESS, requires_channel: '%env(SECURE_SCHEME)%' }
       - { path: ^/resetting/request, roles: PUBLIC_ACCESS, requires_channel: '%env(SECURE_SCHEME)%' }
       - { path: ^/login, roles: PUBLIC_ACCESS, requires_channel: '%env(SECURE_SCHEME)%' }
-      - { path: ^/, roles: PUBLIC_ACCESS, requires_channel: '%env(SECURE_SCHEME)%' }
+      
+      - { path: ^/, roles: PUBLIC_ACCESS, requires_channel: 'https', port: 3000 }
+      - { path: ^/, roles: PUBLIC_ACCESS, requires_channel: 'https', port: 9090 }
+      - { path: ^/, roles: PUBLIC_ACCESS, requires_channel: 'https', port: 9100 }
+      - { path: ^/, roles: PUBLIC_ACCESS, requires_channel: 'https', port: 9115 }
+      
+      - { path: ^/, roles: PUBLIC_ACCESS, requires_channel: '%env(SECURE_SCHEME)%', port: 80 }

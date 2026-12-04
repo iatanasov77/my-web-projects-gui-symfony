@@ -179,3 +179,7 @@ application-monitoring-grafana-datasource_form:
 application-monitoring-grafana-datasource_exporter_form:
     path: /application-monitoring/grafana-datasource-exporter/{datasourceId}={id}
     controller: App\Controller\MyWebProjects\GrafanaDatasourcesController::exporterForm
+
+application-monitoring-grafana:
+    path:       /targets
+    schemes:    [https]
