@@ -208,9 +208,13 @@ vs_application:
                         name: Grafana
                         route: application-monitoring-grafana-datasources
                         attributes:
-                            id: menu-python_virtual_environments
                             target: '_self'
-           
+                    
+                    rabbitmq:
+                        name: RabbitMQ
+                        uri: "http://myprojects.lh:15672"
+                        attributes:
+                            target: '_blank'
 
         profileMenu:
             profile:
